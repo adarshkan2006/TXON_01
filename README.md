@@ -1,49 +1,27 @@
-# TXON_01 — Responsive Personal Portfolio & Landing Page
+# TXON_01 — Personal Portfolio Website
 
-**TXON Web Development Internship — Week 01, Task 01**  
-A standalone, static personal developer portfolio and landing page built for **Adarsh Sanoj Kanoujia** using clean HTML5, CSS3, and Vanilla JavaScript.
+This is my personal portfolio website built for **Task 01 (Week 01)** of the **TXON Web Development Internship**. I created it using HTML, CSS, and JavaScript to showcase my education, skills, projects, and contact details in one place.
 
----
+**Live Demo:** [https://adarshkan2006.github.io/TXON_01/](https://adarshkan2006.github.io/TXON_01/)
 
-## Tech Stack
-- **HTML5** — Semantic single-page structure (`index.html`)
-- **CSS3** — Dark developer theme (`#0d1117`, `#161b22`, `#ff6b00`, `#00c853`), CSS Grid/Flexbox, glassmorphism, 3D card hover transitions, and `100dvh` scroll snapping (`style.css`)
-- **Vanilla JavaScript** — Dynamic time-based greeting, floating ember particle canvas, IntersectionObserver scroll animations, keyboard section navigation, photo lightbox modal, and client-side contact form validation (`main.js`)
-- **Bootstrap Icons CDN** — Lightweight UI and social icons
+## What I Used
+- **HTML5** for structuring the sections (About, Education, Skills, Projects, Experience, and Contact)
+- **CSS3** for the dark theme layout, responsive grid/flexbox design, and mobile menu
+- **JavaScript** for the time-based greeting, photo and resume popups, and form validation
+- **Bootstrap Icons** for clean email, LinkedIn, and GitHub icons
+- **Web3Forms** so visitors can send messages from the contact form straight to my email without needing a backend server
 
----
+## Main Features
+- **Responsive Design:** Works properly on both desktop and mobile screens with a collapsible navigation menu.
+- **Same-Page Popups:** Clicking on my profile photo zooms it in, and clicking the **Resume** button opens my resume directly on the same page.
+- **Working Contact Form:** Checks for valid inputs using JavaScript and sends messages directly to my Gmail via Web3Forms.
+- **Dynamic Greeting:** Changes the welcome message automatically depending on the time of day.
 
-## Key Features
-- **Full-Screen Scroll Snapping & Keyboard Navigation:** Smooth `100dvh` section snapping with `ArrowUp`/`ArrowDown` and active navbar link highlighting.
-- **Dynamic Hero Section:** Time-based greeting (`Good Morning`, `Good Afternoon`, or `Good Evening`), 2-column layout with clickable profile photo modal (`assets/adarsh.png`), resume link, and a 3-column quick-stats bar.
-- **Interactive UI Sections:**
-  - **Education & Languages:** Academic history and language proficiency pills.
-  - **Skills:** Translucent glass tiles with distinct color themes per category.
-  - **Projects:** 3D elevated project cards linking to live deployments and GitHub repositories.
-  - **Experience & Certifications:** Clean gradient-highlighted cards.
-  - **Offline Contact Form:** Pure client-side JavaScript validation for empty fields and email regex format, with instant status feedback.
-- **Responsive Design:** Adapts cleanly across desktop monitors, tablets, and mobile screens with a collapsible hamburger menu.
+## Project Files
+- `index.html` – Main webpage structure
+- `style.css` – Styling, colors, and responsive layout
+- `main.js` – Interactive features and Web3Forms submission
+- `assets/adarsh.png` – Profile image
 
----
-
-## Folder Structure
-```text
-TXON_01/
-├── assets/
-│   └── adarsh.png
-├── index.html
-├── style.css
-├── main.js
-└── README.md
-```
-
----
-
-## How to Run Locally
-No backend, Node.js installation, or build step is required.
-
-1. **Direct Browser Open:** Double-click `index.html` to open it directly in any modern browser.
-2. **Using VS Code Live Server (Recommended):**
-   - Open the `TXON_01` folder in VS Code.
-   - Right-click `index.html` and select **Open with Live Server**.
-3. **Static Hosting:** Upload the `TXON_01` folder directly to **GitHub Pages**, **Netlify**, or **Vercel**.
+## How to Run
+You don't need to install anything. Just open `index.html` in any web browser, or run it using the Live Server extension in VS Code.
