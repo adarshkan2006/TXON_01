@@ -5,7 +5,7 @@ This is my personal portfolio website built for **Task 01 (Week 01)** of the **T
 **Live Demo:** [https://adarshkan2006.github.io/TXON_01/](https://adarshkan2006.github.io/TXON_01/)
 
 ## What I Used
-- **HTML5** for structuring the sections (About, Education, Skills, Projects, Experience, and Contact)
+- **HTML5** for structuring the sections (About, Education, Skills, Projects, Experience & Certificates, and Contact)
 - **CSS3** for the dark theme layout, responsive grid/flexbox design, and mobile menu
 - **JavaScript** for the time-based greeting, photo and resume popups, and form validation
 - **Bootstrap Icons** for clean email, LinkedIn, and GitHub icons
